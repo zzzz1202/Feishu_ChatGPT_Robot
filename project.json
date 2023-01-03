@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "飞书群接入有趣的Al机器人",
+  "description": "飞书群接入有趣的Al机器人",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "飞书群接入有趣的Al机器人",
-  "description": "飞书群接入有趣的Al机器人"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/e7sQmtaTRy7EXZWZ4WaPb.webp.png"
 }
