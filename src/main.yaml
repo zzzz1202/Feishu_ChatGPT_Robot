@@ -293,7 +293,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 如果你觉得在飞书群上体验还不过瘾，那么你可以访问我们团队开发出来的**[ChatGPT独立站版本](https://chat.forchange.cn/)**。
+        - 如果你觉得在飞书群上体验还不过瘾，那么你可以访问我们团队开发出来的👉 <a href="https://chat.forchange.cn/"><font color=191970>ChatGPT独立站版</font></a>
         - |
          ####解决以下问题，欢迎体验收藏💓
           * 🚀 无网络限制
