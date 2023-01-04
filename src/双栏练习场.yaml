@@ -39,7 +39,7 @@ $schema: Dialog
   - 视频:
        地址: https://res.pandateacher.com/RPCGA3ZR1672396245612.mov
        对齐: 居中  #可以设置居中居左居右
-   
+
   - 大纲:
       标题: 2. 创建飞书群之后，点击飞书群的【设置】，添加【群机器人】，跟着👇视频操作即可。
       等级: 1
@@ -52,9 +52,9 @@ $schema: Dialog
       谁: 吴枫
       说:
       - 需要建两个群机器人，分别是【提问❓】机器人🤖️ 和 【回答🗣】机器人🤖️，填写相关信息，并复制它们的webhook地址👇如下：
-  - 图片: 
+  - 图片: #【打开终端，输入模块安装指令】
       地址: https://res.pandateacher.com/7CGAU8621672299406171.png
-  - 图片: 
+  - 图片: #【打开终端，输入模块安装指令】
       地址: https://res.pandateacher.com/QH8MSSPP1672299456471.png
   - 发言:
        谁: 吴枫
@@ -145,7 +145,7 @@ $schema: Dialog
   - 视频:
        地址: https://res.pandateacher.com/8WZTFY731672396245619.mov
        对齐: 居中  #可以设置居中居左居右
-
+ 
 
   - 发言:
        谁: 吴枫
