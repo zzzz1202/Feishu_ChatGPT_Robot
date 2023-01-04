@@ -31,13 +31,14 @@ $schema: Dialog
   - 大纲:
       标题: 一、案例背景
       等级: 1
-  - 发言:
+
+  - 发言:  
        谁: 吴枫
        说:
        - 12月第一个周末 ChatGPT 爆火， 实在是太强了！又一次让我体验到了划时代的产品。
        名词解释:
         - 名词: ChatGPT
-          解释: ChatGPT 是OpenAI这家公司开发的一个产品之一，简单理解为它比搜索引擎更能像人一样思考并和你进行对话，详情见👉[ ChatGPT 官网介绍](https://openai.com/blog/chatgpt/)
+          解释: ChatGPT 是OpenAI这家公司开发的一个产品之一，简单理解为它比搜索引擎更能像人一样思考并和你进行对话，详情见👉<a href="https://openai.com/blog/chatgpt/"><font color=191970>ChatGPT 官网介绍</font></a>
        
   - 发言:
        谁: 吴枫
