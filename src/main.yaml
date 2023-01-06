@@ -38,7 +38,7 @@ $schema: Dialog
        - 12月第一个周末 ChatGPT 爆火， 实在是太强了！又一次让我体验到了划时代的产品。
        名词解释:
         - 名词: ChatGPT
-          解释: ChatGPT 是OpenAI这家公司开发的一个产品之一，简单理解为它比搜索引擎更能像人一样思考并和你进行对话，详情见👉<a href="https://openai.com/blog/chatgpt/"><strong><font color=0000FF>ChatGPT 官网介绍</strong></font></a>
+          解释: ChatGPT 是OpenAI这家公司开发的一个产品之一，简单理解为它比搜索引擎更能像人一样思考并和你进行对话，详情见👉<a href="https://openai.com/blog/chatgpt/"target="_blank"><strong><font color=0000FF>ChatGPT 官网介绍</strong></font></a>
        
   - 发言:
        谁: 吴枫
@@ -294,7 +294,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 如果你觉得在飞书群上体验还不过瘾，那么你可以访问我们团队开发出来的👉 <a href="https://chat.forchange.cn/"><strong><font color=0000FF>ChatGPT独立站版</strong></font></a>
+        - 如果你觉得在飞书群上体验还不过瘾，那么你可以访问我们团队开发出来的👉 <a href="https://chat.forchange.cn/"target="_blank"><strong><font color=0000FF>ChatGPT独立站版</strong></font></a>
         - |
          ####解决以下问题，欢迎体验收藏💓
           * 🚀 无网络限制
