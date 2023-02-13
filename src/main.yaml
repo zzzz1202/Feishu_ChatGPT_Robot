@@ -126,7 +126,7 @@ $schema: Dialog
                   说:
                   - |
                     ```
-                    https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=9c1j8886-b6d9-463d-96f7-ad05a69227af
+                    https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=868vef72-fdf1-471c-aabb-73e734d02391
                     ```
               - 发言:
                   谁: 吴枫
@@ -205,7 +205,7 @@ $schema: Dialog
             - |
              #### 步骤一：保存一下下这个飞书群二维码在手机上👇
         - 图片:
-           地址: https://res.pandateacher.com/BXXOPIIK1672394028347.png
+           地址: https://res.pandateacher.com/RWDY4GTA1676303059872.png
         - 发言:
             谁: 吴枫
             说:
