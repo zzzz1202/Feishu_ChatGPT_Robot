@@ -291,19 +291,6 @@ $schema: Dialog
   - 图片:
         地址: https://res.pandateacher.com/ZUWHDYBU1672760837331.png 
          
-  - 发言:
-       谁: 吴枫
-       说:
-        - 如果你觉得在飞书群上体验还不过瘾，那么你可以访问我们团队开发出来的👉 <a href="https://chat.forchange.cn/"target="_blank"><strong><font color=0000FF>ChatGPT独立站版</strong></font></a>
-        - |
-         ####解决以下问题，欢迎体验收藏💓
-          * 🚀 无网络限制
-          * 🎁 用量无限制
-          * 🌞 秒开无广告 
-          * 📱 移动端适配
-        - 当然如果想要体验 ChatGPT在**微信公众号**的效果，可以联系小南老师👇加入：
-  - 图片:
-        地址: https://res.pandateacher.com/JCUSU4OM1670920131732.png
 
   - 大纲:
       标题: 三、互动交流
