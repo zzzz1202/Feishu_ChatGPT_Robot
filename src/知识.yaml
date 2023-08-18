@@ -127,6 +127,7 @@ $schema: Dialog
        地址: https://res.pandateacher.com/F7D4H3TD1672396245615.mov
        对齐: 居中  #可以设置居中居左居右
        自动全屏播放: 是
+  
   - 发言: 
       谁: 吴枫
       说:
