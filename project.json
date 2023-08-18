@@ -1,7 +1,7 @@
 {
   "name": "飞书群接入 Al ChatGPT 机器人",
   "description": "如何在飞书群接入有趣的Al机器人👨‍💻(开发教程篇)",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "main": "main",
   "input": "src",
   "output": "out",
