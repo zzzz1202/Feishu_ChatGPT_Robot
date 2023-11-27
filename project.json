@@ -1,6 +1,6 @@
 {
-  "name": "飞书群接入 Al ChatGPT 机器人",
-  "description": "如何在飞书群接入有趣的Al机器人👨‍💻(开发教程篇)",
+  "name": "AI 加持飞书群聊",
+  "description": "ChatGPT搭桥，群聊更高效。",
   "version": "0.0.7",
   "main": "main",
   "input": "src",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/5895f0c1/Uk1mDuUD1ynTYcOI74uSG.webp.png"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/Tp-EIE-Lb741h1ARAXPmk.webp.png"
 }
